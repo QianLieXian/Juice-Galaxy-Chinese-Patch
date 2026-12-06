@@ -1,0 +1,106 @@
+# 场景与道具资源
+A crown of gifted esteem; the gatekeeper's beloved shackle.|别人送的王冠，给足了面子，也是守门人舍不得摘下的枷锁。
+Arc high voltage electricity through several foes.|让高压电弧在多个敌人之间跳跃。
+Blow a barrage of bonding bubbles at your foe, trapping weaker creatures within an explosive prison.|朝敌人吹出一串黏泡泡，把弱小的家伙困进一戳就炸的牢笼。
+Can you dig it?|这下可有得挖了。
+Clone held weapon with increased velocity.|复制手中的武器，把复制品更快地甩出去。
+Create a hyder-dense ball of juice that attracts and consumes enemies.|捏出一团密得离谱的果汁，把敌人吸过来吞掉。
+Deck the halls with the corpses of your enemies fa-la-la-la-laaa la la la la|拿敌人的尸体装点大厅，发啦啦啦啦，啦啦啦啦～
+Derptera|呆翅虫
+Does one job and does it well.|只干一件事，但干得很漂亮。
+Dust cast in the eyes of those who'd not sleep, soon to be taken, a prize to keep.|不肯睡？撒一把梦尘，转眼就睡熟，梦里宝贝带回家。
+Everybody likes bubbles!|谁不喜欢泡泡呢！
+Hold 'Shift' to target monsters.|按住 Shift 锁定怪物。
+Ignites enemies for +100% fire damage|点燃敌人，附加 100% 火焰伤害
+It calls to me...|它在呼唤我……
+It defies our understanding of physics.|物理学家看了直挠头。
+It is obeying gravity.|它倒是挺听重力的话。
+Kirbo|卡比球
+Let the slay bells ring!|叮叮当，打得响！
+Materialize a rock and lend it a soul.|凭空捏出一块石头，再借它一个灵魂。
+Materialize and throw an explosive flaming rock.|凭空捏出一块燃烧的石头扔出去，砸到就炸。
+Moisture is the essence of wetness, and wetness is the essence of beauty.|水分是湿润的精髓，湿润是美丽的精髓。
+Really delicious and slightly nutritious.|味道真不错，营养嘛，也有那么一点。
+Really good head protection|护脑袋，确实有一套。
+Really knocks em outta the park.|一杆下去，直接打出场外。
+Really takes care of messy hair|专治乱糟糟的头发。
+Takes a lotta Guts to carry this one.|扛得起这玩意儿，胆量可不能小。
+Telekinetically move and crush a foe that is weaker than you.|用念力挪动比你弱的敌人，还能把它压扁。
+Thanks for your support! :)|谢谢你支持我！ :)
+The pariah's lonely peak.|流放者的孤峰。
+Their light wrung out, endless fear twisted the shadow's dreamers into shades themselves.|光被一点点挤干，无尽的恐惧把阴影中的做梦人也扭成了幽影。
+There is just something off about this pineapple.|这个菠萝怎么看都不太对劲。
+They take one breath in their lifetime, to exhale is to die.|它们一辈子只吸一口气，吐出来，命就没了。
+This weapon was made for pwning noobs in the wilderness.|专为在野外把萌新打回出生点而造。
+Throw a rapidly expanding ball of plasma that detonates upon collision.|扔出一团迅速膨胀的等离子体，撞上东西就炸。
+Was this blade once a body part of some monstrous creature?|这刀原来不会是从哪头巨怪身上长出来的吧？
+When life gives you lemons, make laser beams.|生活给你柠檬？那就榨成激光。
+Welcome to Console. Enter "help" for list of commands...|已打开控制台。输入 "help" 可查看命令列表……
+# 动态装备、改键与菜单
+~Color shifted ({0:0.0000})|色相偏移（{0}）
+~Plus {0} to {1}|{1} +{0}
+~<color=#fff>{0:0.0}%</color> {1}, you have <color=#fff>{2:0}</color>|<color=#fff>{0}%</color> {1}，现有 <color=#fff>{2}</color>
+~btn Down: {0}|下方向键：{0}
+~btn Up: {0}|上方向键：{0}
+~btn Submit: {0}|确认键：{0}
+~Rebinding Controls... {0:0.00}|请按下新按键……（{0} 秒）
+Waiting for input...|等待按键……
+^Slide Duration: |每页停留：
+Eternity|手动翻页
+~{0:0.00} sec|{0} 秒
+Menu|菜单
+Thank you for supporting development!\nLinks to get the game below.\n\n<color=#666>  -Fishlicka</color>|谢谢你支持游戏开发！\n下方链接可以获取游戏。\n\n<color=#666>  -Fishlicka</color>
+Thank you for supporting development!\nClick below to open the Steam store page.\n\n<color=#666>  -Fishlicka</color>|谢谢你支持游戏开发！\n点击下方按钮打开 Steam 商店页面。\n\n<color=#666>  -Fishlicka</color>
+~\r\nIf you'd like to support development, you can do that by purchasing any of the Juice Galaxy DLCs!\r\n\r\nInstalling one will unlock the {0} and my eternal gratitude.\r\n\r\nThank you, and enjoy!\r\n-Fishlicka\r\n|\r\n想支持开发的话，可以购买任意一款《果汁银河》的 DLC！\r\n\r\n安装后会解锁{0}，外加我永无止境的感谢。\r\n\r\n谢谢，玩得开心！\r\n-Fishlicka\r\n
+~\r\nWelcome to the Notebook DLC Slideshow!\r\n\r\nYou can access these scans and other files in the JG Goodies folder within the Juice Galaxy folder.\r\n\r\nThese are my personal notes and weren't meant for mortal eyes. I have removed spoilers though. I will add to this collection over time, so check in every once in a while.\r\n\r\nDon't forget to pick up your {0} in the old man's saloon.\r\n\r\nThank you so much for your support! <color=#aa0022><3</color>\r\n-Fishlicka\r\n|\r\n欢迎翻阅开发者笔记 DLC！\r\n\r\n游戏目录里的 JG Goodies 文件夹也能找到这些扫描件和其他文件。\r\n\r\n这是我自己的笔记，本来可没打算让凡人看到。剧透已剪掉，我还会陆续添新内容，记得有空回来翻一翻。\r\n\r\n别忘了去老爷子的酒馆领{0}。\r\n\r\n太感谢你的支持了！ <color=#aa0022><3</color>\r\n-Fishlicka\r\n
+\r\nTrying to open the DLC folder on your computer.\r\n\r\nIf this button fails, you can do this instead:\r\n\r\n 1. Right-click Juice Galaxy in your Steam Library\r\n 2. Click Manage\r\n 3. Click Browse Local Files\r\n 4. Open the folder named 'JG Goodies'\r\n|\r\n正在尝试打开 DLC 文件夹。\r\n\r\n如果按钮没反应，可以手动打开：\r\n\r\n 1. 在 Steam 库中右键点击《果汁银河》\r\n 2. 选择「管理」\r\n 3. 选择「浏览本地文件」\r\n 4. 打开 JG Goodies 文件夹\r\n
+\r\nTrying to open the Soundtrack folder on your computer.\r\n\r\nIf this button fails, you can do this instead:\r\n\r\n 1. Right-click the Soundtrack item in your Steam Library\r\n 2. Click Manage\r\n 3. Click Browse Local Files\r\n\r\n|\r\n正在尝试打开原声带文件夹。\r\n\r\n如果按钮没反应，可以手动打开：\r\n\r\n 1. 在 Steam 库中右键点击游戏原声带\r\n 2. 选择「管理」\r\n 3. 选择「浏览本地文件」\r\n\r\n
+# 更深层的场景角色、录音机与动态提示
+Automobile|汽车
+Baby Dragin|幼拢
+Bouncy Ball|弹力球
+Bubble|泡泡
+Creator|造物主
+Cuddlebug|抱抱虫
+Dactyl|翼蜥
+Dragin|拢
+Fleach|跳蚤蛭
+Gravestone|墓碑
+Hellagator|地狱鳄
+Hellgrazer|狱原兽
+Koaladog|考拉犬
+Koalath|考拉兽
+Old Man's Box|老爷子的箱子
+Pollywog|蝌蚪
+Skelly|骷髅仔
+Skinny|瘦条
+Squibard|鱿头鸟
+your future self|未来的你
+your past self|过去的你
+Being Buried|埋入土中
+Evil Cave|邪门洞窟
+Ptooie!|呸！
+Not enough room in inventory.|背包没空位了。
+^Hotkey assigned: |已绑定快捷键：
+^Hotkey unassigned: |已取消快捷键：
+~{0}:   {1:0}   (costs {2:0} Juice)|{0}：{1}（消耗 {2} 果汁）
+~Not enough {0} or {1}!|{0}或{1}不够！
+~Out of {0} and {1}!|{0}和{1}都用完了！
+Monster|怪物
+DPad|方向键
+DPadUp|方向键上
+DPadDown|方向键下
+DPadLeft|方向键左
+DPadRight|方向键右
+LeftStick|左摇杆
+RightStick|右摇杆
+LeftStickPress|按下左摇杆
+RightStickPress|按下右摇杆
+LeftShoulder|左肩键（LB）
+RightShoulder|右肩键（RB）
+LeftTrigger|左扳机（LT）
+RightTrigger|右扳机（RT）
+ButtonSouth|下方键（A／×）
+ButtonEast|右侧键（B／○）
+ButtonWest|左侧键（X／□）
+ButtonNorth|上方键（Y／△）

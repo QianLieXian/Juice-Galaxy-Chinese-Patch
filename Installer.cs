@@ -76,7 +76,8 @@ internal static class Installer
                 string actual = exists ? Payload.Hash(destination) : "-";
                 string desired = restore ? entry.Stock : entry.Chinese;
                 if (actual == desired) continue;
-                if (actual != (restore ? entry.Chinese : entry.Stock))
+                bool upgrading = actual == entry.Previous;
+                if (!upgrading && actual != (restore ? entry.Chinese : entry.Stock))
                     throw new InvalidDataException("文件与补丁支持的 Windows v0.3.0 版本不符：" + entry.Path);
 
                 string after = Path.Combine(stage, entry.Id + ".after");
@@ -87,8 +88,15 @@ internal static class Installer
                         File.Copy(Path.Combine(payload, entry.Id + ".new"), after);
                     else
                     {
-                        byte[] patch = File.ReadAllBytes(Path.Combine(payload, entry.Id + (restore ? ".restore" : ".install")));
-                        File.WriteAllBytes(after, Delta.Apply(File.ReadAllBytes(destination), patch));
+                        byte[] source = File.ReadAllBytes(destination);
+                        if (upgrading)
+                            source = Delta.Apply(source, File.ReadAllBytes(Path.Combine(payload, entry.Id + ".upgrade")));
+                        if (!upgrading || restore)
+                        {
+                            string suffix = restore ? ".restore" : ".install";
+                            source = Delta.Apply(source, File.ReadAllBytes(Path.Combine(payload, entry.Id + suffix)));
+                        }
+                        File.WriteAllBytes(after, source);
                     }
                     if (Payload.Hash(after) != desired)
                         throw new InvalidDataException("补丁校验失败：" + entry.Path);

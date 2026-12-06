@@ -9,6 +9,7 @@ internal static class BuildPayload
         string original = args[0];
         string installed = args[1];
         string output = args[2];
+        string previous = args.Length > 3 ? args[3] : null;
         Directory.CreateDirectory(output);
         string[] changed = { "globalgamemanagers", "resources.assets", "sharedassets2.assets",
             "sharedassets3.assets", "sharedassets4.assets", "sharedassets5.assets",
@@ -25,7 +26,13 @@ internal static class BuildPayload
             byte[] chinese = File.ReadAllBytes(target);
             File.WriteAllBytes(Path.Combine(output, id + ".install"), Delta.Create(stock, chinese));
             File.WriteAllBytes(Path.Combine(output, id + ".restore"), Delta.Create(chinese, stock));
-            manifest.Add(string.Join("\t", "Juice Galaxy_Data/" + name, Payload.Hash(source), Payload.Hash(target), id));
+            string stockHash = Payload.Hash(source);
+            string chineseHash = Payload.Hash(target);
+            string oldHash = PreviousHash(previous, name, stockHash, chineseHash);
+            if (oldHash != null)
+                File.WriteAllBytes(Path.Combine(output, id + ".upgrade"),
+                    Delta.Create(File.ReadAllBytes(Path.Combine(previous, name)), chinese));
+            manifest.Add(string.Join("\t", "Juice Galaxy_Data/" + name, stockHash, chineseHash, id, oldHash));
         }
         var extra = new List<string>(added);
         string licenseDirectory = Path.Combine(installed, "Chinese/Fusion-Pixel-Licenses");
@@ -36,8 +43,19 @@ internal static class BuildPayload
             string id = manifest.Count.ToString("00");
             string target = Path.Combine(installed, name);
             File.Copy(target, Path.Combine(output, id + ".new"), true);
-            manifest.Add(string.Join("\t", "Juice Galaxy_Data/" + name, "-", Payload.Hash(target), id));
+            string chineseHash = Payload.Hash(target);
+            manifest.Add(string.Join("\t", "Juice Galaxy_Data/" + name, "-", chineseHash, id,
+                PreviousHash(previous, name, "-", chineseHash)));
         }
         File.WriteAllLines(Path.Combine(output, "manifest.tsv"), manifest);
+    }
+
+    private static string PreviousHash(string previous, string name, string stock, string chinese)
+    {
+        if (previous == null) return null;
+        string path = Path.Combine(previous, name);
+        if (!File.Exists(path)) return null;
+        string hash = Payload.Hash(path);
+        return hash == stock || hash == chinese ? null : hash;
     }
 }

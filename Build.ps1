@@ -1,6 +1,7 @@
 param(
     [Parameter(Mandatory = $true)][string]$OriginalData,
-    [Parameter(Mandatory = $true)][string]$LocalizedData
+    [Parameter(Mandatory = $true)][string]$LocalizedData,
+    [string]$PreviousData
 )
 $ErrorActionPreference = 'Stop'
 $OriginalData = (Resolve-Path -LiteralPath $OriginalData).Path.TrimEnd('\')
@@ -12,7 +13,11 @@ try {
     if ($LASTEXITCODE) { throw 'Installer compilation failed.' }
     & $csc /nologo /optimize+ /out:BuildPayload.exe Delta.cs Payload.cs BuildPayload.cs
     if ($LASTEXITCODE) { throw 'Builder compilation failed.' }
-    & .\BuildPayload.exe $OriginalData $LocalizedData payload
+    $buildArgs = @($OriginalData, $LocalizedData, 'payload')
+    if ($PreviousData) {
+        $buildArgs += (Resolve-Path -LiteralPath $PreviousData).Path.TrimEnd('\')
+    }
+    & .\BuildPayload.exe @buildArgs
     if ($LASTEXITCODE) { throw 'Payload generation failed.' }
 } finally {
     Pop-Location
